@@ -232,3 +232,11 @@ This project is not affiliated with, endorsed by, or sponsored by any of the dat
 **star the repo** ⭐ — it's the best way to support the project.
 
 </div>
+
+---
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
+## License
+
+This project is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
